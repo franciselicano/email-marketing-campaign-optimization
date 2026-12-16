@@ -9,4 +9,4 @@ optimize customer targeting.
 
 ## Dataset
 MineThatData Email Analytics and Data Mining Challenge
-(Kevin Hillstrom, 2008).
+(Kevin Hillstrom, 2008)
